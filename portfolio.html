@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sai Kumar Portfolio</title>
+<style>
+  :root {
+    --ink: #14181f;
+    --muted: #5d6675;
+    --paper: #f6f4ef;
+    --card: #ffffff;
+    --line: #e2dfd6;
+    --accent: #0f5f4e;
+    --accent-soft: #e4f0ec;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Georgia", "Iowan Old Style", "Palatino Linotype", serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 28px; }
+
+  /* Header */
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); margin: 0 0 14px; font-weight: 600;
+  }
+  h1 { font-size: 3rem; line-height: 1.1; margin: 0 0 14px; font-weight: 700; letter-spacing: -0.01em; }
+  .lede { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0 0 24px; }
+  .links { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.95rem; }
+  .links a {
+    color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft);
+    margin-right: 22px; padding-bottom: 2px;
+  }
+  .links a:hover { border-bottom-color: var(--accent); }
+
+  /* Sections */
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  h2 {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 24px; font-weight: 600;
+  }
+
+  /* Education */
+  .edu { display: grid; grid-template-columns: 1fr; gap: 18px; }
+  .edu-item { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 20px 24px; }
+  .edu-item h3 { margin: 0 0 4px; font-size: 1.15rem; }
+  .edu-item .detail { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.92rem; color: var(--muted); margin: 0; }
+  .tag {
+    display: inline-block; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.78rem; background: var(--accent-soft); color: var(--accent);
+    padding: 2px 10px; border-radius: 999px; margin-top: 8px; font-weight: 600;
+  }
+
+  /* Projects */
+  .project { padding: 24px 0; border-top: 1px solid var(--line); }
+  .project:first-of-type { border-top: none; padding-top: 0; }
+  .project h3 { font-size: 1.25rem; margin: 0 0 8px; }
+  .project p { margin: 0 0 10px; }
+  .stack { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 0.88rem; color: var(--muted); margin: 0; }
+  .stack strong { color: var(--ink); font-weight: 600; }
+
+  /* About */
+  .about p { max-width: 680px; margin: 0 0 14px; }
+
+  /* Contact */
+  .contact p { margin: 0 0 12px; }
+  .contact a { color: var(--accent); }
+
+  footer {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 0.85rem; color: var(--muted);
+    padding: 28px 0 56px;
+  }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 2.3rem; }
+    header { padding-top: 48px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <p class="eyebrow">Genomics Data Science · Galway, Ireland</p>
+  <h1>Sai Kumar Kallepu</h1>
+  <p class="lede">Bioinformatics and genomic data analysis, from raw sequence data to biological interpretation.</p>
+  <div class="links">
+    <a href="https://github.com/Saikumar0509">GitHub</a>
+    <a href="https://www.linkedin.com/in/sai-kumar-kallepu-88335a277">LinkedIn</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about">
+      <p>I am a genomics data scientist with an MSc in Genomics Data Science from the University of Galway and a B.Tech in Biotechnology and Genetic Engineering. My work centres on sequence analysis, comparative genomics, RNA-seq workflows and variant calling.</p>
+      <p>I am looking for genomics and bioinformatics roles in Ireland and across the EU, and I am open to relocating within Ireland.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <div class="edu-item">
+        <h3>MSc Genomics Data Science</h3>
+        <p class="detail">University of Galway · Completed January 2026</p>
+        <span class="tag">Result: H3 (Third Class Honours), 47% average</span>
+      </div>
+      <div class="edu-item">
+        <h3>B.Tech Biotechnology and Genetic Engineering</h3>
+        <p class="detail">BIHER, Chennai, India · 2019–2023</p>
+        <span class="tag">First Class · CGPA 7.97 (74.7%)</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Selected Projects</h2>
+
+    <article class="project">
+      <h3>Honeybee Mitochondrial Genome Diversity</h3>
+      <p>MSc thesis. Investigated mitochondrial genome variation in honeybees to assess evolutionary adaptation and genetic diversity. Built a sequence analysis and comparative genomics pipeline.</p>
+      <p class="stack"><strong>Tools:</strong> BLAST, SAMtools, Python</p>
+    </article>
+
+    <article class="project">
+      <h3>Breast Cancer Differential Expression Analysis</h3>
+      <p>RNA-seq pipeline for differential expression analysis and functional enrichment.</p>
+      <p class="stack"><strong>Tools:</strong> DESeq2, FastQC, clusterProfiler, R</p>
+    </article>
+
+    <article class="project">
+      <h3>Somatic Variant Calling with GATK Mutect2</h3>
+      <p>Tumour/normal somatic variant calling, filtering and annotation.</p>
+      <p class="stack"><strong>Tools:</strong> GATK, SAMtools, Python, Docker</p>
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Happy to talk about genomics roles, collaborations or my projects.</p>
+      <p><a href="https://github.com/Saikumar0509">github.com/Saikumar0509</a></p>
+      <p><a href="https://www.linkedin.com/in/sai-kumar-kallepu-88335a277">LinkedIn profile</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Sai Kumar Kallepu · Galway, Ireland</p>
+</footer>
+
+</body>
+</html>
